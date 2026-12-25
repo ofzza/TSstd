@@ -1,6 +1,8 @@
 {
   "stack": "typescript",
-  "ignore": [".workflow/*"],
+  "project": {
+    "ignore": [".workflow/*"]
+  },
   "showcaseViews": {
     "ts": "source"
   },

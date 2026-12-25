@@ -15,6 +15,7 @@
 
 - Approval of each draft plan segment (S6, S7).
 - Confirming that S11's results are recorded, so `.workflow/.temp/showroom-alpha3/` can be deleted.
+- Confirming that the `showroom` 0.1.0-beta.3 upgrade's results are recorded, so `.workflow/.temp/showroom-beta3/` can be deleted.
 
 ## Running
 
@@ -46,3 +47,6 @@ None.
 - 2026-11-18: S11 approved ("Approve S11"), and implemented.
 - 2026-11-18: S11 checkpoint approved ("Approve and commit").
 - 2026-11-18: Stopped after `515300c` committed `.workflow/STATE.md` unformatted (a trailing space); resumed at your answer ("Resume, follow-up commit"), fixed in a follow-up commit.
+- 2026-12-25: At your request, tested the `showroom` 0.1.0-beta.3 upgrade in a copy of the repository: only `showroom.json`'s `ignore` must move under `project`; the check, its type checking and the Pages build pass.
+- 2026-12-25: Fast path, as you chose ("Fast path"): `showroom` upgraded to 0.1.0-beta.3, `showroom.json`'s `ignore` moved under `project`, and the version mentions in `AGENTS.md` and the specification's pitfall updated.
+- 2026-12-25: The `showroom` 0.1.0-beta.3 fast-path checkpoint approved ("Approve and commit").
